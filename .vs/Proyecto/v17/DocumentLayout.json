@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\frontend\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\frontend\\frmregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\backend\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\backend\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\backend\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\backend\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\backend\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\backend\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|c:\\users\\hhgok\\source\\repos\\proyecto\\proyecto\\pojos\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF5FA4D2-97DE-43B4-943C-74E14236933F}|Proyecto\\Proyecto.csproj|solutionrelative:proyecto\\pojos\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto\\Program.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Program.cs",
+              "RelativeToolTip": "Proyecto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T04:41:21.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmMenu.cs",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmMenu.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:48:03.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmRegistrar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmRegistrar.cs [Design]",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmRegistrar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:47:39.47Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmUsuarios.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmUsuarios.cs [Design]",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmUsuarios.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:47:23.659Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmUsuarios.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:10:48.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\Login.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\Login.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\Login.cs [Design]",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:12:26.051Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\Login.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\Login.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\Login.cs",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\Login.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwEAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:01:34.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmMenu.cs [Design]",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:29:31.085Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmRegistrar.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "RelativeDocumentMoniker": "Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "RelativeToolTip": "Proyecto\\FrontEnd\\frmRegistrar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:04:00.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\UserService.cs",
+              "RelativeDocumentMoniker": "Proyecto\\Backend\\UserService.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\UserService.cs",
+              "RelativeToolTip": "Proyecto\\Backend\\UserService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAWwBwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:54:45.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Proyecto\\Backend\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\UserRepository.cs",
+              "RelativeToolTip": "Proyecto\\Backend\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:37:01.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Proyecto\\Backend\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Backend\\PasswordHasher.cs",
+              "RelativeToolTip": "Proyecto\\Backend\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:35:23.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Pojos\\User.cs",
+              "RelativeDocumentMoniker": "Proyecto\\Pojos\\User.cs",
+              "ToolTip": "C:\\Users\\hhgok\\source\\repos\\Proyecto\\Proyecto\\Pojos\\User.cs",
+              "RelativeToolTip": "Proyecto\\Pojos\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:34:19.775Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
